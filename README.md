@@ -10,7 +10,7 @@ The picker can be navigated by model or keys (as explained below), and will disp
 
 
 ## Accessibility
-Accessibility is baked into the picker, to allow easy access for screen readers and keyboard access. 
+Accessibility is baked into the picker, to allow easy keyboard access. 
 
 | Key |	What it does |
 |-----|---------|
