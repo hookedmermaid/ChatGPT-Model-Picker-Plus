@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "ChatGPT Model Picker Plus",
+  "description": "Splits the ChatGPT model picker into Chat and Work tabs.",
+  "version": "0.6.0",
+  "icons": { 
+    "16": "icons/fig16.png", 
+    "32": "icons/fig32.png", 
+    "48": "icons/fig48.png", 
+    "128": "icons/fig128.png" 
+  },
+  "action": { 
+    "default_icon": { 
+      "16": "icons/fig16.png", 
+      "32": "icons/fig32.png" 
+    } 
+  },
+  "content_scripts": [
+    { "matches": ["https://chatgpt.com/*"], "js": ["content.js"], "run_at": "document_idle" }
+  ]
+}
